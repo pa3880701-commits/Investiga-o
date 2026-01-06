@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CientiSaúde</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Fundo com degradê */
+        body {
+            background: linear-gradient(135deg, #0077b6, #00b4d8, #90e0ef, #caf0f8);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        @keyframes gradientBG {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        header {
+            background: rgba(0, 119, 182, 0.9);
+            color: #fff;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        header img {
+            height: 60px;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+
+        nav a:hover {
+            color: #ffd60a;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.85);
+            margin: 30px auto;
+            border-radius: 12px;
+            max-width: 1000px;
+            transition: transform 0.6s ease, box-shadow 0.6s ease;
+        }
+
+        section h2 {
+            color: #0077b6;
+            margin-bottom: 20px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            width: 280px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: left;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #0077b6;
+        }
+
+        /* Formulário de contacto */
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #0077b6;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            transition: border-color 0.3s;
+        }
+
+        form input:focus, form textarea:focus {
+            border-color: #0077b6;
+            outline: none;
+        }
+
+        form button {
+            background: #0077b6;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        form button:hover {
+            background: #005f87;
+        }
+
+        footer {
+            background: rgba(0, 119, 182, 0.9);
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* Navegação suave */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Animação para caixas */
+        .animated-box {
+            opacity: 0;
+            transform: translateY(50px);
+        }
+
+        .animated-box.active {
+            opacity: 1;
+            transform: translateY(0);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.jpeg">
+        <h1>CientiSaúde</h1>
+        <nav>
+            <a href="#formacao">Formação</a>
+            <a href="#consultoria">Consultoria</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#aluguer">Aluguer</a>
+            <a href="#contactos">Contactos</a>
+        </nav>
+    </header>
+
+    <section id="formacao">
+        <h2>Formação e Capacitação em Saúde</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Cursos e Workshops</h3>
+                <p>Seminários e palestras sobre saúde com práticas baseadas em evidências e protocolos de segurança.</p>
+            </div>
+            <div class="card">
+                <h3>Metodologia Científica</h3>
+                <p>Treinamentos em pesquisa, cuidados de enfermagem de alta qualidade e biossegurança.</p>
+            </div>
+            <div class="card">
+                <h3>Segurança do Paciente</h3>
+                <p>Capacitação para melhorar a prática clínica com foco na segurança do paciente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="consultoria">
+        <h2>Consultoria Científica e Investigação</h2>
+        <ul>
+            <li>Mentoria para pesquisadores, docentes e estudantes em teses e artigos científicos.</li>
+            <li>Apoio na elaboração e acompanhamento de projetos de investigação.</li>
+            <li>Consultoria personalizada para departamentos e grupos de pesquisa.</li>
+        </ul>
+    </section>
+
+    <!-- Caixa animada Serviços -->
+    <section id="servicos" class="animated-box">
+        <h2>Serviços de Saúde e Gestão</h2>
+        <ul>
+            <li>Prestação de serviços de saúde e assistência médico-sanitária (incluindo home-care).</li>
+            <li>Montagem de enfermaria domiciliar para cuidados multidisciplinares.</li>
+            <li>Apoio e gestão de unidades de saúde (clínicas, hospitais e centros especializados).</li>
+        </ul>
+    </section>
+
+    <!-- Caixa animada Aluguer -->
+    <section id="aluguer" class="animated-box">
+        <h2>Alocação e Aluguer de Materiais Hospitalares</h2>
+        <p>Disponibilizamos cadeiras de rodas, camas hospitalares e outros equipamentos para cuidados domiciliares.</p>
+    </section>
+
+    <section id="contactos">
+        <h2>Contactos</h2>
+        <form>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Seu email" required>
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CientiSaúde. Evidência, método e excelência em saúde.</p>
+    </footer>
+
+    <!-- JavaScript
